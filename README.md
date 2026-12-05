@@ -43,3 +43,10 @@ Each entry names its source in the JSON; most are the carrier's own published su
 Data is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Attribute "OnCrew" with a link to this repo or to [oncrew.ai](https://oncrew.ai).
 
 Maintained by [OnCrew](https://oncrew.ai), the AI receptionist for HVAC, plumbing, and electrical companies. These codes power OnCrew's carrier-specific setup guides, and this dataset is published so nobody has to re-research them.
+
+## Interactive Tools & Companion Open Datasets (Updated December 5, 2026)
+
+- [Interactive Call-Forwarding Setup Wizard](https://oncrew.ai/tools/call-forwarding-wizard)
+- [2026 US Contractor Phone Coverage Benchmark (7,749 Websites, CC-BY-4.0 GitHub Repo)](https://github.com/Quirk6/contractor-phone-coverage-benchmark-2026)
+- [2026 Small-Business Call Timing Study (2,067 Live Calls)](https://oncrew.ai/resources/small-business-calls-2026)
+- [OnCrew Press & Open Data Hub](https://oncrew.ai/press) | Live demo line: `(213) 319-5075`
