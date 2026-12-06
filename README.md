@@ -49,5 +49,6 @@ Maintained by [OnCrew](https://oncrew.ai), the AI receptionist for HVAC, plumbin
 - [Interactive Call-Forwarding Setup Wizard](https://oncrew.ai/tools/call-forwarding-wizard)
 - [2026 US Contractor Phone Coverage Benchmark (7,749 Websites, CC-BY-4.0 GitHub Repo)](https://github.com/Quirk6/contractor-phone-coverage-benchmark-2026)
 - [2026 Small-Business Call Timing Study (2,067 Live Calls)](https://oncrew.ai/resources/small-business-calls-2026)
-- [Answering Service Pricing Index (74 Verified Vendors, CC-BY-4.0 JSON & CSV)](https://oncrew.ai/answering-service-pricing-index)
+- [Answering Service Pricing Index (80 Verified Vendors, CC-BY-4.0 JSON & CSV)](https://oncrew.ai/answering-service-pricing-index)
+- [Free 14-Trade Contractor Phone Audit (A-F Grade, Zero Login)](https://oncrew.ai/tools/phone-audit)
 - [OnCrew Press & Open Data Hub](https://oncrew.ai/press) | Live demo line: `(213) 319-5075`
